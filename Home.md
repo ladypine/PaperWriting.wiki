@@ -6,6 +6,10 @@ This Wiki is the on-going work of students in the Seminar of Selected papers on 
 
 1. Forward References
 
+2. Figures that appear before they are referenced in text.
+
+3.Figures that do not include the full information required to understand them, are unreadable (font is too small, markings are too small, indistinguishable, close) .
+
 
 
 ## What makes a good paper? 
