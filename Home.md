@@ -14,6 +14,10 @@ This Wiki is the on-going work of students in the Seminar of Selected papers on 
 
 5. Using a lot of text in figures' captions (instead of writing it as part of the paper's text)
 
+6. Qualitative analysis of results instead of quantitative analysis when actual measurements are available
+
+7. Not comparing the results to the actual baseline 
+
 
 ## What makes a good paper? 
 
