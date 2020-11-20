@@ -18,6 +18,8 @@ This Wiki is the on-going work of students in the Seminar of Selected papers on 
 
 7. Not comparing the results to the actual baseline 
 
+8. Only throughput displayed in the graphs, might hide degradation and overheads
+
 
 ## What makes a good paper? 
 
@@ -27,4 +29,4 @@ This Wiki is the on-going work of students in the Seminar of Selected papers on 
 
 3. Data Sharing - making the data generated during the research available for the community. This can be useful especially
 when such datasets are not usually available (for instance, data collected about data centers can usually be generated only by large
-tech companies like Google).  
+tech companies like Google).
