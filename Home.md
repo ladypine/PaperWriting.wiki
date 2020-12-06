@@ -20,6 +20,7 @@ This Wiki is the on-going work of students in the Seminar of Selected papers on 
 
 8. Only throughput displayed in the graphs, might hide degradation and overheads
 
+9. No clear scale (or units) on the x-axis or the y-axis in a graph 
 
 ## What makes a good paper? 
 
