@@ -31,3 +31,5 @@ This Wiki is the on-going work of students in the Seminar of Selected papers on 
 3. Data Sharing - making the data generated during the research available for the community. This can be useful especially
 when such datasets are not usually available (for instance, data collected about data centers can usually be generated only by large
 tech companies like Google).
+
+4. Novel Ideas - the paper describes some original ideas which were not described in other works in the past 
