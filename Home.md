@@ -22,7 +22,7 @@ This Wiki is the on-going work of students in the Seminar of Selected papers on 
 
 9. No clear scale (or units) are shown on the x-axis or the y-axis in a graph
 
-10. Not double checking spelling and latex rendering errors.
+10. Not double checking the spelling and the latex rendering.
 
 ## What makes a good paper? 
 
