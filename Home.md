@@ -4,11 +4,11 @@ This Wiki is the on-going work of students in the Seminar of Selected papers on 
 
 ## What makes a bad paper?
 
-1. Forward References
+1. Making forward References
 
-2. Figures that appear before they are referenced in text.
+2. Displaying figures that appear before they are referenced in the text.
 
-3. Figures that do not include the full information required to understand them, are unreadable (font is too small, markings are too small, indistinguishable, close) .
+3. Displaying figures that are not preceded with all of the information required to understand them, or displaying unreadable figures (using too small font, or too small and indistinguishable markings).
 
 4. Repetition and redundancy (restating points you have already made). 
 
@@ -20,7 +20,9 @@ This Wiki is the on-going work of students in the Seminar of Selected papers on 
 
 8. Only throughput displayed in the graphs, might hide degradation and overheads
 
-9. No clear scale (or units) on the x-axis or the y-axis in a graph 
+9. No clear scale (or units) are shown on the x-axis or the y-axis in a graph
+
+10. Not double checking spelling and latex rendering errors.
 
 ## What makes a good paper? 
 
