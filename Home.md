@@ -24,7 +24,7 @@ This Wiki is the on-going work of students in the Seminar of Selected papers on 
 
 10. Not double checking the spelling and the latex rendering. (proofreading)
 
-11. Using initials without defining them at the first occurance.
+11. Using initials without defining them at the first occurrence.
 
 ## What makes a good paper? 
 
