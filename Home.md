@@ -22,7 +22,9 @@ This Wiki is the on-going work of students in the Seminar of Selected papers on 
 
 9. No clear scale (or units) are shown on the x-axis or the y-axis in a graph
 
-10. Not double checking the spelling and the latex rendering.
+10. Not double checking the spelling and the latex rendering. (proofreading)
+
+11. Using initials without defining them at the first occurance.
 
 ## What makes a good paper? 
 
