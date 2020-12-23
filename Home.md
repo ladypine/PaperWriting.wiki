@@ -36,4 +36,6 @@ This Wiki is the on-going work of students in the Seminar of Selected papers on 
 when such datasets are not usually available (for instance, data collected about data centers can usually be generated only by large
 tech companies like Google).
 
-4. Novel Ideas - the paper describes some original ideas which were not described in other works in the past 
+4. Novel Ideas - the paper describes some original ideas which were not described in other works in the past.
+
+5. Usefulness: the paper has an effect on the work of others. Other people are expected to think or work differently after they have read it or used the system.
