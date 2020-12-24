@@ -39,3 +39,9 @@ tech companies like Google).
 4. Novel Ideas - the paper describes some original ideas which were not described in other works in the past.
 
 5. Usefulness: the paper has an effect on the work of others. Other people are expected to think or work differently after they have read it or used the system.
+
+6. Open Questions: The paper address an issue with an open question to motivate the reader , then it explain the importance AND the challenges involved answering such a question even before "digging deeper".
+
+7. Good encapsulation : The paper uses a lot "next we show" and give reference to the coming sections. 
+Newer components, changes suggestions and relevant takeaways are mentioned , and only mentioned , then explained and discussed in detail later on.   
+
