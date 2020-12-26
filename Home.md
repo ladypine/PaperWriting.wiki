@@ -45,3 +45,5 @@ tech companies like Google).
 7. Good encapsulation : The paper uses a lot "next we show" and give reference to the coming sections. 
 Newer components, changes suggestions and relevant takeaways are mentioned , and only mentioned , then explained and discussed in detail later on.   
 
+8. Assumptions made by the authors are clearly stated. These assumptions should also be realistic.
+
