@@ -47,3 +47,7 @@ Newer components, changes suggestions and relevant takeaways are mentioned , and
 
 8. Assumptions made by the authors are clearly stated. These assumptions should also be realistic.
 
+9. The reader is able to read the figures by themselves 
+
+10. Sensitivity and respect in case of criticising other works or solutions 
+
