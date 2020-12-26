@@ -26,6 +26,8 @@ This Wiki is the on-going work of students in the Seminar of Selected papers on 
 
 11. Using initials without defining them at the first occurrence.
 
+12. The conclusion section does not contain practical suggestions and conclusions based on the work done (in case it is possible)
+
 ## What makes a good paper? 
 
 1. Repeatability of Results - the ability to repeat experiments (and evaluation). It requires from the author to describe exactly the different steps taken during the experiments (or evaluation).
