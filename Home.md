@@ -28,7 +28,7 @@ This Wiki is the on-going work of students in the Seminar of Selected papers on 
 
 12. The conclusion section does not contain practical suggestions and conclusions based on the work done (in case it is possible)
 
-13. Use of **NON Consistent** font and case in similar sections (i.e. titles should all be of the same font and case, texts should be of the same font and case and etc.. )
+13. Using **NON Consistent** font and case in similar sections (i.e. titles should all be of the same font and case, texts should be of the same font and case and etc.. )
 
 ## What makes a good paper? 
 
