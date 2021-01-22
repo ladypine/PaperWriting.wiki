@@ -56,3 +56,5 @@ Newer components, changes suggestions and relevant takeaways are mentioned , and
 10. Sensitivity and respect in case of criticizing other works or solutions
 
 11. Using plethora of figures and graphs, it makes the paper clearer, and more comprehensible.
+
+12. Presenting all around, complete overview encompassing all aspects of the presented work.
