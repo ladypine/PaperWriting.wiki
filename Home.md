@@ -53,6 +53,8 @@ Newer components, changes suggestions and relevant takeaways are mentioned , and
 
 9. The reader is able to read the figures by themselves 
 
-10. Sensitivity and respect in case of criticising other works or solutions
+10. Sensitivity and respect in case of criticizing other works or solutions
 
 11. Detailed and annotated charts and figures
+
+12. Using plethora of figures and graphs, it makes the paper clearer, and more comprehensible.
