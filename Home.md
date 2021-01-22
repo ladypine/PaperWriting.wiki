@@ -51,10 +51,8 @@ Newer components, changes suggestions and relevant takeaways are mentioned , and
 
 8. Assumptions made by the authors are clearly stated. These assumptions should also be realistic.
 
-9. The reader is able to read the figures by themselves 
+9. Detailed and annotated charts and figures so the reader is able to read the figures by themselves 
 
 10. Sensitivity and respect in case of criticizing other works or solutions
 
-11. Detailed and annotated charts and figures
-
-12. Using plethora of figures and graphs, it makes the paper clearer, and more comprehensible.
+11. Using plethora of figures and graphs, it makes the paper clearer, and more comprehensible.
